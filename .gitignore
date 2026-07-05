@@ -1,0 +1,109 @@
+```gitignore
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# Python Build
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Backend Temporary Videos
+# =========================
+backend/temp/*.mp4
+backend/temp/*.avi
+backend/temp/*.mov
+backend/temp/*.mkv
+
+# =========================
+# ML Model Checkpoints
+# (Uncomment if you DON'T want to upload trained models)
+# =========================
+# *.pkl
+# *.pt
+# *.pth
+# *.onnx
+# *.h5
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+.history/
+
+# =========================
+# PyCharm
+# =========================
+.idea/
+
+# =========================
+# Node.js / React
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Build
+frontend/build/
+frontend/dist/
+dist/
+
+# =========================
+# Coverage
+# =========================
+.coverage
+coverage/
+htmlcov/
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.tox/
+.mypy_cache/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Git
+# =========================
+*.orig
+```
